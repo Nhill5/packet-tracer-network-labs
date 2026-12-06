@@ -1,8 +1,8 @@
 # Packet Tracer Network Labs
 
-> 🚧 **Work in progress:** I'm still building on this project. More analysis, results and write-ups are coming at the end of the Fall 2026 semester.
+> 🚧 **Work in progress:** I'm still building on this project. More analysis, results and write-ups are coming in mid-December 2026.
 
-Hands-on networking labs I built in **Cisco Packet Tracer** for my Computer Networks course at Hampton University (CSC 571, Fall 2026). Each lab has the finished `.pkt` file, screenshots of the working network, and a short write-up of how it works and what I verified.
+Hands-on networking labs I built in **Cisco Packet Tracer**. Each lab has the finished `.pkt` file, screenshots of the working network, and a short write-up of how it works and what I verified.
 
 | Lab | What I built | Skills |
 |---|---|---|
@@ -27,4 +27,4 @@ Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) (free
 - A single router or gateway in the path is a **single point of failure**, and I saw this directly in testing.
 - IoT networks add a registration/management layer (the gateway) on top of normal Wi-Fi and DHCP, and the gateway is both the convenience and the risk.
 
-*Course lab work; the lab instructions belong to the course and are not reproduced here.*
+*The original lab instructions are not reproduced here.*
