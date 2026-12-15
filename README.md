@@ -1,8 +1,8 @@
 # Packet Tracer Network Labs
 
-> 🚧 **Work in progress:** I'm still building on this project. More analysis, results and write-ups are coming in mid-December 2026.
+Hands-on networking labs I built in **Cisco Packet Tracer** (a simulation, not physical hardware). In the smart-home lab, I followed a motion sensor event through the gateway to the lamp it switches on. Each lab has the finished `.pkt` file, screenshots of the working network, and a short write-up of how it works and what I verified.
 
-Hands-on networking labs I built in **Cisco Packet Tracer**. Each lab has the finished `.pkt` file, screenshots of the working network, and a short write-up of how it works and what I verified.
+![Lab 2 topology: three interconnected LANs](lab2-interconnected-lans/images/topology.png)
 
 | Lab | What I built | Skills |
 |---|---|---|
